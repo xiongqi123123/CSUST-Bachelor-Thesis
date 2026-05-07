@@ -1,0 +1,51 @@
+% !TeX program = xelatex
+% !TeX encoding = UTF-8
+\documentclass{csust-latex-template}
+
+\thesistitle{论文中文题目}
+\englishtitle{English Title of the Thesis}
+\school{长沙理工大学}
+\college{学院名称}
+\major{专业名称}
+\classnum{班级}
+\studentname{姓名}
+\studentid{你的学号}
+\advisor{指导教师}
+\advisortitle{}
+\completiondate{20xx 年 x 月}
+\thesisyear{20xx 届}
+\headerlogofile{csust/csust-page.png}
+
+% 黑白 LOGO
+% \wordmarkfile{csust/CSUST-clean.png}
+% \logofile{csust/LOGO-bw.png}
+
+% 蓝色 LOGO
+\wordmarkfile{csust/CSUST-BLUE.png}
+\logofile{csust/LOGO-Blue.png}
+
+\begin{document}
+
+\makecover
+\makethesistitlepage
+\input{sections/authorization}
+
+\pagenumbering{Roman}
+\csustfrontmatter
+\input{sections/abstract}
+
+\tableofcontents
+\clearpage
+
+\csustmainmatter
+\input{sections/chapter01}
+\input{sections/chapter02}
+\input{sections/chapter03}
+\input{sections/chapter04}
+\input{sections/chapter05}
+\input{sections/references}
+\input{sections/acknowledgements}
+% \input{sections/appendix}
+\label{LastMainPage}
+
+\end{document}
